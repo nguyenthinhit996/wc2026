@@ -75,10 +75,8 @@ function canEnterResult_old(match) {
 }
 
 function canEnterResult(match) {
-  const VN_OFFSET_MS = 7 * 60 * 60 * 1000; // UTC+7
-  const nowVN = Date.now() + VN_OFFSET_MS;
-  const kickoffVN = new Date(match.kickoff_time).getTime() + VN_OFFSET_MS;
-  return nowVN >= kickoffVN + RESULT_DELAY_MS;
+  const kickoffUTC = new Date(match.kickoff_time + '+07:00').getTime();
+  return Date.now() >= kickoffUTC + RESULT_DELAY_MS;
 }
 
 /* ---------- Chấm điểm 1 dự đoán ---------- */
