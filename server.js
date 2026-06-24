@@ -70,8 +70,15 @@ function isLocked(match) {
 /* ---------- Đã đủ thời gian để nhập kết quả chưa? ---------- */
 // Chỉ cho nhập kết quả sau khi trận bắt đầu ít nhất 3 giờ (đảm bảo trận đã kết thúc).
 const RESULT_DELAY_MS = 3 * 3600 * 1000;
-function canEnterResult(match) {
+function canEnterResult_old(match) {
   return Date.now() >= new Date(match.kickoff_time).getTime() + RESULT_DELAY_MS;
+}
+
+function canEnterResult(match) {
+  const VN_OFFSET_MS = 7 * 60 * 60 * 1000; // UTC+7
+  const nowVN = Date.now() + VN_OFFSET_MS;
+  const kickoffVN = new Date(match.kickoff_time).getTime() + VN_OFFSET_MS;
+  return nowVN >= kickoffVN + RESULT_DELAY_MS;
 }
 
 /* ---------- Chấm điểm 1 dự đoán ---------- */
