@@ -1,0 +1,42 @@
+[
+  {
+    "match_id": "m001",
+    "round": "Vòng bảng - Lượt 1",
+    "team1": "Việt Nam",
+    "team2": "Thái Lan",
+    "kickoff_time": "2026-06-15T19:00:00+07:00",
+    "status": "finished",
+    "actual_result": "team1",
+    "actual_score": "2-1"
+  },
+  {
+    "match_id": "m002",
+    "round": "Vòng bảng - Lượt 1",
+    "team1": "Brazil",
+    "team2": "Argentina",
+    "kickoff_time": "2026-06-16T02:00:00+07:00",
+    "status": "finished",
+    "actual_result": "draw",
+    "actual_score": "1-1"
+  },
+  {
+    "match_id": "m003",
+    "round": "Vòng bảng - Lượt 2",
+    "team1": "Pháp",
+    "team2": "Đức",
+    "kickoff_time": "2026-06-29T23:00:00+07:00",
+    "status": "finished",
+    "actual_result": "draw",
+    "actual_score": "2-1"
+  },
+  {
+    "match_id": "m004",
+    "round": "Vòng bảng - Lượt 2",
+    "team1": "Tây Ban Nha",
+    "team2": "Bồ Đào Nha",
+    "kickoff_time": "2026-06-30T02:00:00+07:00",
+    "status": "finished",
+    "actual_result": "team1",
+    "actual_score": "10-1"
+  }
+]
